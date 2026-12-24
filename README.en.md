@@ -46,3 +46,7 @@ A Windows keyboard auto-clicker utility. The application UI is labeled **LF è¿žå
 Download and run the program only from a trusted source. Use the SHA-256 value above to verify file integrity. This repository provides a compiled executable only. It does not include source code, and the source code or runtime behavior has not been independently audited.
 
 [Switch to Chinese](README.md)
+
+## Source
+
+[`src/reconstructed/`](src/reconstructed/) contains C# source reconstructed from the managed .NET executable. It is not the original project source and should be reviewed and tested before maintenance or rebuilding.
